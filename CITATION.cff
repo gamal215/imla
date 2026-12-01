@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this tool, please cite it as below."
+title: "إملاء — Arabic spelling-exercise generator"
+abstract: "Rule-based generator of Arabic spelling exercises: hamza seats, hamzat al-wasl, ta marbuta, alif maqsura, alif al-fariqa, sun and moon lam, tanwin support alif, and unwritten letters. Every answer carries the grammar rule that produced it."
+authors:
+  - family-names: "أيمن"
+    given-names: "جمال"
+    alias: "Gamal Ayman"
+version: 0.2.0
+date-released: 2026-12-01
+license: Apache-2.0
+repository-code: "https://github.com/gamal215/imla"
+keywords:
+  - arabic
+  - spelling
+  - dictation
+  - education
