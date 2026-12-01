@@ -1,0 +1,25 @@
+{
+  "name": "imla",
+  "version": "0.2.0",
+  "description": "مولّد تدريبات الإملاء العربية بالقواعد — rule-based Arabic spelling-exercise generator, offline, with a reason for every answer.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "./src/all.js",
+  "browser": "./dist/imla.js",
+  "files": [
+    "src",
+    "dist",
+    "demo",
+    "README.md",
+    "LICENSE",
+    "NOTICE",
+    "CITATION.cff"
+  ],
+  "scripts": {
+    "test": "node test/test.mjs",
+    "build": "esbuild src/all.js --bundle --format=iife --global-name=Imla --outfile=dist/imla.js"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
