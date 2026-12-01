@@ -1,0 +1,15 @@
+{
+  "title": "إملاء — Arabic spelling-exercise generator",
+  "upload_type": "software",
+  "description": "<p>Rule-based generator of Arabic spelling exercises: hamza seats, hamzat al-wasl, ta marbuta, alif maqsura, alif al-fariqa, sun and moon lam, tanwin support alif, and unwritten letters. Every answer carries the grammar rule that produced it.</p><p>Written by Gamal Ayman with AI assistance. Tested with the automated tests in the repository. No independent human review yet.</p>",
+  "creators": [
+    {
+      "name": "Ayman, Gamal",
+      "orcid": "0009-0009-6853-7174"
+    }
+  ],
+  "license": "Apache-2.0",
+  "access_right": "open",
+  "version": "0.3.0",
+  "language": "eng"
+}
