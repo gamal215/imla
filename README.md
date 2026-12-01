@@ -97,3 +97,7 @@ Every generated answer carries the rule that produced it so a teacher can audit 
 Apache-2.0. See `LICENSE` and `NOTICE`.
 
 Copyright 2026 جمال أيمن (Gamal Ayman).
+
+## الخطوط (الإصدار 0.3.0)
+
+العرض التجريبي فيه منتقي خط: أميري، أميري قرآن، نوتو نسخ، أو خط النظام. الخطوط مجمّعة في `fonts/` فتعمل دون اتصال، وتحت SIL Open Font License 1.1 (انظر `NOTICE` و`fonts/OFL.txt`). الاختيار يُحفظ في المتصفح فقط. لا تغيير في الشيفرة أو النتائج.
