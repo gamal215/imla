@@ -7,7 +7,7 @@
   :root { --ink:#1d2321; --soft:#5c6b66; --line:#dfe5e2; --bg:#fbfbf8; --accent:#2f6b53; --warn:#8a5a00; --chip:#eef4f0; }
   * { box-sizing:border-box; }
   body { margin:0; background:var(--bg); color:var(--ink);
-    font-family:"Amiri","Scheherazade New","Noto Naskh Arabic","Times New Roman",serif; line-height:1.9; }
+    font-family:var(--font); line-height:1.9; }
   main { max-width:1000px; margin:0 auto; padding:40px 24px 80px; }
   h1 { font-size:2.1rem; margin:0 0 4px; font-weight:700; }
   .sub { color:var(--soft); margin:0 0 28px; font-size:1.02rem; }
@@ -45,6 +45,7 @@
 </style>
 <main>
   <h1>إملاء</h1>
+<div style="text-align:center;font-size:.9rem;margin:.3rem 0"><label for="fontpick">الخط</label> <select id="fontpick"></select></div>
   <p class="sub">مولّد تدريبات إملاء بالقواعد: اختر الأسر والنوع والمستوى، واحصل على ورقة عمل بمفتاح إجابة، لكل إجابة قاعدتها. يعمل في الصفحة نفسها بلا خادم.</p>
 
   <div class="panel noprint">
@@ -90,6 +91,7 @@
   <div class="grid" id="rules"></div>
 </main>
 
+<script src="../fonts/picker.js"></script>
 <script src="../dist/imla.js"></script>
 <script>
 const $ = (id) => document.getElementById(id);
@@ -173,4 +175,4 @@ if (q.get('rules')) {
 }
 if (q.get('key') === '1') { state.showKey = true; $('toggleKey').textContent = 'أخفِ مفتاح الإجابة'; }
 if (q.get('auto') === '1') run();
-                                            </script>
+</script>
