@@ -1,0 +1,16 @@
+imla (إملاء)
+Copyright 2026 جمال أيمن (Gamal Ayman)
+
+This product includes software developed by Gamal Ayman.
+
+The Arabic spelling rules implemented here follow classical Arabic orthography
+as taught in Egyptian and wider Arabic school curricula: hamza seat selection by
+vowel strength (kasra > damma > fatha > sukun), hamzat al-wasl vs hamzat al-qat',
+ta marbuta vs ta maftuha, alif maqsura vs alif tamma, alif al-fariqa, sun and
+moon lam, and the supporting alif of tanwin.
+
+The hamza seat comparison is the same rule implemented in the author's tool
+sahhih (صحّح), kept consistent deliberately.
+
+The word and sentence banks in src/ were written by the author from standard
+Arabic school spelling lists. No text is reproduced from any published source.
