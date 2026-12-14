@@ -1,5 +1,8 @@
 # إملاء — Arabic spelling-exercise generator
 
+![Rule-based Arabic spelling-exercise generator: hamza seats, wasl vs qat, ta marbuta, alif maqsura, alif al-fariqa, sun and moon lam, tanwin alif, with the grammar rule on every answer. Offline. — نسخة تجريبية](assets/screenshot.png)
+
+
 Rule-based generator of Arabic spelling (إملاء) exercises, with the grammar rule attached to every answer. Nine spelling-rule families, five exercise types, a seeded worksheet generator, and a rulebook written for a teacher to read aloud. No server, no model, no dependencies.
 
 **Version 0.2.0.** Name: إملاء.
